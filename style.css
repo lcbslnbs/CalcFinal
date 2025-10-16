@@ -1,0 +1,100 @@
+/* Fundo */
+body {
+  font-family: Arial, sans-serif;
+  background: url("https://images.unsplash.com/photo-1705475025559-ad8efdedc74f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1wcmVzc29yYSUyMDNkfGVufDB8fDB8fHww") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Container com vidro translúcido + neon azul/verde */
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  border-radius: 20px;
+  border: 2px solid rgba(0, 255, 200, 0.5);
+  padding: 30px;
+  max-width: 320px;
+  width: 90%;
+  color: #e8ffff;
+  text-shadow: 0 0 6px rgba(0, 255, 200, 0.6);
+  position: relative;
+  box-shadow:
+    0 0 15px rgba(0, 255, 255, 0.8),
+    0 0 30px rgba(0, 255, 180, 0.6),
+    0 0 60px rgba(0, 255, 200, 0.5);
+  animation: neonPulse 2s infinite alternate;
+}
+
+@keyframes neonPulse {
+  0% {
+    box-shadow:
+      0 0 20px rgba(0, 255, 255, 0.9),
+      0 0 40px rgba(0, 255, 180, 0.7),
+      0 0 80px rgba(0, 255, 200, 0.6);
+  }
+  100% {
+    box-shadow:
+      0 0 30px rgba(0, 255, 255, 1),
+      0 0 60px rgba(0, 255, 180, 0.9),
+      0 0 100px rgba(0, 255, 200, 0.8);
+  }
+}
+
+/* Títulos, labels e inputs */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Botão neon */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #00ffe0, #00b3ff);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow:
+    0 0 10px rgba(0, 255, 255, 0.8),
+    0 0 20px rgba(0, 255, 180, 0.6);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00b3ff, #00ffe0);
+  box-shadow:
+    0 0 20px rgba(0, 255, 255, 1),
+    0 0 40px rgba(0, 255, 180, 0.8),
+    0 0 80px rgba(0, 255, 200, 0.6);
+  transform: scale(1.05);
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
